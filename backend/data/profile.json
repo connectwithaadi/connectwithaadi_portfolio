@@ -1,0 +1,47 @@
+{
+  "name": "Aditya Kumar Singh",
+  "tagline": "Applied AI Developer",
+  "bio": "A curious mind, a builder at heart, and someone who loves turning ideas into reality. Exploring tech, creating things, and figuring it out along the way.",
+  "location": "India",
+  "email": "aaditya2357@gmail.com",
+  "links": {
+    "github": "https://github.com/connectwithaadi",
+    "linkedin": "https://www.linkedin.com/in/connectwithaadii",
+    "twitter": "https://x.com/connectwithaadi"
+  },
+  "skills": [
+    "Python",
+    "FastAPI",
+    "PyTorch",
+    "LangChain",
+    "RAG Pipelines",
+    "LLM Fine-tuning",
+    "Vector Databases",
+    "React",
+    "Docker",
+    "AWS"
+  ],
+  "experience": [
+    {
+      "role": "AI & Backend Developer Intern",
+      "org": "Zipbolt Innovations",
+      "duration": "Dec 2026 — Present",
+      "description": "Developing AI-powered applications and backend systems, focusing on Agentic AI workflows, LLM integration, API development, and building intelligent solutions using Python and LangGraph.",
+      "current": true
+    },
+    {
+      "role": "AI Quality Assurance Intern",
+      "org": "Definable",
+      "duration": "Nov - Dec 2026",
+      "description": "Worked on quality assurance of AI-powered applications, focusing on functional testing, test case design, and bug identification. Evaluated AI-generated outputs to improve accuracy, consistency, and overall system reliability.",
+      "current": false
+    },
+    {
+      "role": "Started building",
+      "org": "Self-taught, projects & open source",
+      "duration": "Mid 2025",
+      "description": "Picked up Python and backend development by shipping small projects, then moved into ML and LLM tooling.",
+      "current": false
+    }
+  ]
+}

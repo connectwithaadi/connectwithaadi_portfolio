@@ -1,0 +1,146 @@
+[
+  {
+  "id": "ghumakkad-ai",
+  "title": "Ghumakkad AI",
+  "description": "An AI-powered multi-agent travel planner that creates personalized itineraries and discovers Indian destinations similar to international locations.",
+  "long_description": "Built an AI-powered travel companion using FastAPI and LangGraph to coordinate specialized agents for flight guidance, hotel discovery, weather information, and itinerary generation. Integrated Groq LLMs, Model Context Protocol (MCP), Tavily, and OpenWeather for external information retrieval. Also developed Destination Twin, a separate recommendation engine that compares international destinations with curated Indian destination profiles using weighted climate, landscape, nature, experience, and seasonal similarity. Implemented PostgreSQL-backed conversation persistence using LangGraph checkpointers.",
+  "tech": [
+    "Python",
+    "FastAPI",
+    "LangGraph",
+    "Groq",
+    "MCP",
+    "Tavily",
+    "OpenWeather",
+    "PostgreSQL",
+    "Pydantic",
+    "Jinja2"
+  ],
+  "categories": [
+    "Agentic AI",
+    "Multi-Agent Systems",
+    "LLM",
+    "Backend"
+  ],
+  "github": "https://github.com/connectwithaadi/Ghumakkad---LangGraph-Multi-Agent-Travel-Planner",
+  "demo": "",
+  "featured": true,
+  "image": ""
+  },
+  {
+  "id": "erp-financial-agent",
+  "title": "ERP Financial Agent",
+  "description": "An Agentic AI-powered financial validation and investigation system that detects accounting inconsistencies and explains rejected journal entries.",
+  "long_description": "Built a financial validation prototype that combines deterministic accounting rules with LLM-powered investigation. It validates manual journal adjustments using Pydantic, detects debit-credit mismatches, unknown accounts, duplicate journal IDs, missing FX rates, and reconciliation gaps. Integrates Groq through LangChain to generate finance-friendly rejection explanations and investigation recommendations while keeping AI outputs separate from validation decisions. Includes SHA-256 audit fingerprints, deterministic fallback explanations, and automated testing.",
+  "tech": [
+    "Python",
+    "Pandas",
+    "Pydantic",
+    "LangChain",
+    "Groq",
+    "pytest",
+    "JSON"
+  ],
+  "categories": [
+    "Agentic AI",
+    "LLM",
+    "Backend",
+    "FinTech"
+  ],
+  "github": "https://github.com/connectwithaadi/AI-Native-financial#erp-financial-agent",
+  "demo": "",
+  "featured": true,
+  "image": ""
+  },
+  {
+  "id": "roister",
+  "title": "AI Lead Qualification",
+  "description": "A full-stack AI-powered platform that qualifies B2B leads against an Ideal Customer Profile (ICP) using LLM-based company and job-title evaluation.",
+  "long_description": "Built a full-stack lead qualification platform that processes ICP documents and large CSV datasets to identify high-quality B2B prospects. Integrates Groq LLMs to generate evaluation prompts and classify leads based on company and title fit. Implements streaming CSV ingestion, deterministic email and domain validation, cursor-based pagination, batched database operations, PostgreSQL persistence using Prisma, and structured pipeline status tracking. Includes retry handling, response validation, and qualified-lead CSV exports.",
+  "tech": [
+    "TypeScript",
+    "Next.js",
+    "React",
+    "Groq API",
+    "PostgreSQL",
+    "Prisma ORM",
+    "Render"
+  ],
+  "categories": [
+    "Full Stack",
+    "LLM",
+    "AI Automation",
+    "Backend"
+  ],
+  "github": "https://github.com/connectwithaadi/Lead-List-Qualification",
+  "demo": "https://roister-ygh3.onrender.com",
+  "featured": true,
+  "image": ""
+  },
+  {
+  "id": "agentic-chatbot",
+  "title": "Agentic Chatbot – LangGraph",
+  "description": "A tool-enabled AI chatbot with RAG, web search, real-time utilities, and human-in-the-loop stock purchase workflows.",
+  "long_description": "Developed an Agentic AI chatbot using LangGraph to orchestrate LLM interactions and dynamic tool execution. Integrated PDF-based Retrieval-Augmented Generation using FAISS and Google Gemini embeddings, Tavily web search, stock price retrieval, calculator, and real-time weather tools. Implemented human-in-the-loop approval workflows for stock purchase simulations, persistent multi-conversation memory using SQLite checkpointing, and Streamlit-based chat interactions. Containerized the application using Docker and configured CI/CD automation with GitHub Actions to build and push Docker images to Docker Hub and deploy the application on AWS EC2.",
+  "tech": [
+    "Python",
+    "LangGraph",
+    "LangChain",
+    "Groq",
+    "FAISS",
+    "Google Gemini Embeddings",
+    "Streamlit",
+    "Docker",
+    "AWS EC2",
+    "GitHub Actions",
+    "Tavily",
+    "SQLite"
+  ],
+  "categories": [
+    "Agentic AI",
+    "RAG",
+    "LLM",
+    "Backend",
+    "Cloud & DevOps"
+  ],
+  "github": "https://github.com/connectwithaadi/Agentic-Chatbot-using-LangGraph",
+  "demo": "",
+  "featured": true,
+  "image": ""
+},
+{
+  "id": "enterprise-agentic-rag",
+  "title": "Enterprise-Grade Agentic RAG",
+  "description": "An enterprise-oriented Agentic RAG system featuring intelligent query routing, hybrid-quality retrieval, FlashRank reranking, safety guardrails, and comprehensive LLM evaluation.",
+  "long_description": "Designed and developed an enterprise-oriented Agentic RAG platform using LangGraph and FastAPI. Implemented a Planner-Retriever-Responder architecture that distinguishes conversational queries from technical queries and intelligently decides when document retrieval is required. Built a multi-format ingestion pipeline supporting PDF, HTML, TXT, DOCX, and PPTX documents, with Gemini embeddings and Qdrant Cloud for vector search. Integrated a two-stage retrieval pipeline using Qdrant for candidate retrieval and FlashRank cross-encoder reranking to improve contextual relevance. Added NeMo Guardrails for input/output safety, Portkey LLM Gateway for provider routing and fallback, Pydantic Logfire and LangSmith for observability, and a RAGAS-based evaluation pipeline covering faithfulness, answer relevancy, context precision, context recall, answer correctness, and tool correctness.",
+  "tech": [
+    "Python",
+    "FastAPI",
+    "LangGraph",
+    "Groq",
+    "Google Gemini Embeddings",
+    "Qdrant Cloud",
+    "FlashRank",
+    "Portkey",
+    "NeMo Guardrails",
+    "RAGAS",
+    "LangSmith",
+    "Pydantic Logfire",
+    "Streamlit",
+    "Docker"
+  ],
+  "categories": [
+    "Agentic AI",
+    "RAG",
+    "LLM",
+    "Backend",
+    "AI Evaluation"
+  ],
+  "github": "https://github.com/connectwithaadi/Enterprise-Grade-RAG",
+  "demo": "",
+  "featured": true,
+  "image": ""
+}
+  
+  
+]
