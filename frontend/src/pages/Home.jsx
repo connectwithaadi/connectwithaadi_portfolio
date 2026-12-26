@@ -1,4 +1,4 @@
-import profileImage from "./profile.png";
+
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
@@ -6,6 +6,7 @@ import { api } from "../api";
 import NodeOrbit from "../components/NodeOrbit";
 import ProjectListItem from "../components/ProjectListItem";
 import ExperienceTimeline from "../components/ExperienceTimeline";
+import profileImage from "./profile.png";
 
 export default function Home() {
   const [profile, setProfile] = useState(null);
@@ -127,7 +128,7 @@ export default function Home() {
 
       </div>
 
-      {/* Experience timeline — fills the empty space below the grid */}
+      {/* Experience timeline */}
       <div className="mt-5">
         <ExperienceTimeline items={profile?.experience || []} />
       </div>
