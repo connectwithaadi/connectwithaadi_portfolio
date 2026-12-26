@@ -42,7 +42,7 @@ export default function Home() {
           className="relative rounded-xl2 overflow-hidden min-h-[320px] bg-ink group"
         >
           <img
-            src="/src/pages/profile.png"
+            src={profileImage}
             alt="Aditya Kumar Singh"
             className="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
           />
